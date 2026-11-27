@@ -102,6 +102,8 @@ __pycache__/
 MPD Analysis/example_MPD_data/
 *AEwin64 Users Manual/
 Mistras/EasyAE/old/
+# spier16/Figures/floating_pd_only/
+# spier16/Figures/max_v/
 
 *.pyc
 *.wfs
